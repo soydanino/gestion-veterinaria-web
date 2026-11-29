@@ -47,4 +47,4 @@ src/
 
 ## Equipo
 
-Isabella Arango · Isabella Ramírez · David Niño
+David Nino · Isabella Ramirez · Isabella Arango

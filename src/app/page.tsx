@@ -216,7 +216,7 @@ export default function Landing() {
 
       <footer className="lp-footer">
         <div className="lp-brand"><Logo /><span>Gestión Veterinaria</span></div>
-        <p>Proyecto de Ingeniería de Software · Pontificia Universidad Javeriana Cali · 2026-2<br />Isabella Arango · Isabella Ramírez · David Niño</p>
+        <p>Proyecto de Ingeniería de Software · Pontificia Universidad Javeriana Cali · 2026-2<br />David Nino · Isabella Ramirez · Isabella Arango</p>
         <div className="lp-foot-links">
           <a href="https://github.com/soydanino/gestion-veterinaria-web" target="_blank" rel="noopener"><i className="ph-bold ph-github-logo" />Web</a>
           <a href="https://github.com/soydanino/gestion-veterinaria-api" target="_blank" rel="noopener"><i className="ph-bold ph-github-logo" />API</a>
